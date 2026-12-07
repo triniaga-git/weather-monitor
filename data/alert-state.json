@@ -1,11 +1,11 @@
 {
   "arctic": {
-    "status": "extreme",
-    "lastAlertWeek": "2026-W49"
-  },
-  "ny": {
     "status": "normal",
     "lastAlertWeek": null
+  },
+  "ny": {
+    "status": "extreme",
+    "lastAlertWeek": "2026-W50"
   },
   "tokyo": {
     "status": "extreme",
@@ -16,8 +16,8 @@
     "lastAlertWeek": null
   },
   "jakarta": {
-    "status": "normal",
-    "lastAlertWeek": null
+    "status": "extreme",
+    "lastAlertWeek": "2026-W50"
   },
   "galapagos": {
     "status": "normal",
